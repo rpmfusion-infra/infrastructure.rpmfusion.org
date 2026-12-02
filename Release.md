@@ -35,7 +35,5 @@ title: ReleaseProcess
 
 * Lock tags: koji-rpmfusion lock-tag  --master f32-free
 
-* Add fedora updates repository to the just release tag
-
 * Update the koji external repos tag to point to fedora releases
 
